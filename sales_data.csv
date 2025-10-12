@@ -1,0 +1,11 @@
+Date,Region,Product,Units Sold,Revenue
+2023-01-01,North,Laptop,10,12000.0
+2023-01-02,South,Mouse,150,3750.0
+2023-01-03,North,Laptop,12,14400.0
+2023-01-04,East,Keyboard,80,4000.0
+2023-01-05,West,Monitor,20,7000.0
+2023-01-06,South,Mouse,140,3500.0
+2023-01-07,West,Monitor,22,7700.0
+2023-01-08,North,Laptop,15,18000.0
+2023-01-09,East,Keyboard,75,3750.0
+2023-01-10,South,Mouse,160,
